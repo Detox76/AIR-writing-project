@@ -1,7 +1,11 @@
-# ✋ Air Writing PRO
+# ✋ Air Writing
 
 A real-time gesture-based drawing system using OpenCV and MediaPipe.
 
+---
+
+##  How it works
+Uses MediaPipe hand tracking + OpenCV to detect finger gestures and draw in real-time.
 ---
 
 ## Features
