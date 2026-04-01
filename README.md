@@ -4,8 +4,9 @@ A real-time gesture-based drawing system using OpenCV and MediaPipe.
 
 ---
 
-##  How it works
-Uses MediaPipe hand tracking + OpenCV to detect finger gestures and draw in real-time.
+## How it works
+
+Uses MediaPipe hand tracking and OpenCV to detect finger positions and interpret gestures (draw, erase, clear) in real-time.
 ---
 
 ## Features
